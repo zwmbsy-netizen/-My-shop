@@ -40,15 +40,15 @@
     .circles-wrap {
       display: flex;
       flex-wrap: wrap;
-      gap: 28px;
+      gap: 24px;
       justify-content: center;
       align-items: center;
       width: 100%;
     }
 
     .circle-btn {
-      width: 220px;
-      height: 220px;
+      width: 195px;
+      height: 195px;
       border-radius: 50%;
       display: flex;
       flex-direction: column;
@@ -77,14 +77,14 @@
     }
 
     .circle-title {
-      font-size: 1.35rem;
+      font-size: 1.25rem;
       font-weight: 800;
       text-shadow: 0 2px 10px rgba(0, 140, 255, 0.7);
     }
 
     .circle-arrow {
       margin-top: 8px;
-      font-size: 1.25rem;
+      font-size: 1.2rem;
       color: #4db8ff;
       font-weight: bold;
     }
@@ -108,34 +108,40 @@
 </head>
 <body>
 
-  <!-- الشاشة الرئيسية: ألعاب سوني وألعاب ستيم -->
+  <!-- الشاشة الرئيسية -->
   <div id="home-screen" class="screen active">
     <div class="circles-wrap">
-      <!-- حط رابط قسم ألعاب سوني مكان https://example.com/sony -->
-      <a class="circle-btn" href="https://example.com/sony" target="_blank" rel="noopener noreferrer">
-        <span class="circle-title">ألعاب سوني</span>
+      <a class="circle-btn" href="https://loadingstore.rmz.gg/category/ksm-alaaab-sony5-fU" target="_blank" rel="noopener noreferrer">
+        <span class="circle-title">ألعاب سوني 5</span>
         <span class="circle-arrow">«</span>
       </a>
 
-      <!-- يفتح شاشة ألعاب ستيم (أوف لاين وأون لاين) -->
       <button type="button" class="circle-btn" onclick="openScreen('steam-screen')">
         <span class="circle-title">ألعاب ستيم</span>
         <span class="circle-arrow">«</span>
       </button>
+
+      <a class="circle-btn" href="https://loadingstore.rmz.gg/category/bkgat-alaaab-aoflayn-Pw" target="_blank" rel="noopener noreferrer">
+        <span class="circle-title">البكجات</span>
+        <span class="circle-arrow">«</span>
+      </a>
+
+      <a class="circle-btn" href="https://loadingstore.rmz.gg/category/ksm-al7ryal-6S" target="_blank" rel="noopener noreferrer">
+        <span class="circle-title">السبعة ريال</span>
+        <span class="circle-arrow">«</span>
+      </a>
     </div>
   </div>
 
   <!-- شاشة ألعاب ستيم: أوف لاين وأون لاين -->
   <div id="steam-screen" class="screen">
     <div class="circles-wrap">
-      <!-- حط رابط ألعاب ستيم أوف لاين مكان https://example.com/steam-offline -->
-      <a class="circle-btn" href="https://example.com/steam-offline" target="_blank" rel="noopener noreferrer">
+      <a class="circle-btn" href="https://loadingstore.rmz.gg/category/alaaab-aoflayn-CJ" target="_blank" rel="noopener noreferrer">
         <span class="circle-title">ألعاب أوف لاين</span>
         <span class="circle-arrow">«</span>
       </a>
 
-      <!-- حط رابط ألعاب ستيم أون لاين مكان https://example.com/steam-online -->
-      <a class="circle-btn" href="https://example.com/steam-online" target="_blank" rel="noopener noreferrer">
+      <a class="circle-btn" href="https://loadingstore.rmz.gg/category/ksm-alaaab-stym-aonlayn-BL" target="_blank" rel="noopener noreferrer">
         <span class="circle-title">ألعاب أون لاين</span>
         <span class="circle-arrow">«</span>
       </a>
